@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://jan-eggenberger.ch">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=D97757&center=true&vCenter=true&width=640&lines=Software+Engineer+%40+Federer+Informatik+AG;Building+AI-powered+SaaS+from+Switzerland;Agents%2C+automation+%26+scalable+web+apps;Next.js+%C2%B7+TypeScript+%C2%B7+C%23+%C2%B7+SQL;Shipping+fast%2C+learning+constantly" alt="Building AI-powered SaaS from Switzerland">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=D97757&center=true&vCenter=true&width=640&lines=Software+Engineer+%40+Federer+Informatik+AG;Building+AI-powered+SaaS+from+Switzerland;Agents%2C+automation+%26+scalable+web+apps;Next.js+%C2%B7+TypeScript+%C2%B7+C%23;Shipping+fast%2C+learning+constantly" alt="Building AI-powered SaaS from Switzerland">
   </a>
 </p>
 
@@ -35,7 +35,7 @@ const jan = {
   company: "Federer Informatik AG",
   location: "Switzerland",
   focus: ["AI-powered SaaS", "agents & automation", "scalable web apps"],
-  stack: ["Next.js", "TypeScript", "C#", "SQL"],
+  stack: ["Next.js", "TypeScript", "C#"],
   sideProjects: ["ha-meira.ch", "helvetibill.ch"],
   alwaysLearning: true,
 };
@@ -61,9 +61,6 @@ const jan = {
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,cs,html,css" alt="TypeScript, JavaScript, C#, HTML, CSS">
-  <br>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/Xbase%2B%2B-00599C?style=flat-square" alt="Xbase++">
 </p>
 
 **Frontend**
