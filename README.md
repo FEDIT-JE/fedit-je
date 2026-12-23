@@ -1,71 +1,102 @@
-<h1 align="center">Hi there 👋 I'm Jan</h1>
+<!-- Previous version of this README: backup/README-2026-12-23.md -->
 
 <p align="center">
-  💻 Software Engineer from Switzerland <br>
-  🚀 Building scalable software & constantly learning
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,50:1f2937,100:d97757&text=Jan%20Eggenberger&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Software%20Engineer%20%C2%B7%20Switzerland&descAlignY=58&descSize=18" alt="Jan Eggenberger – AI Engineer & Software Engineer from Switzerland" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://ha-meira.ch">
-    <img src="https://img.shields.io/badge/Website-ha--meira.ch-000000?style=for-the-badge&logoColor=white">
-  </a>
-  <a href="https://helvetibill.ch">
-    <img src="https://img.shields.io/badge/Website-helvetibill.ch-000000?style=for-the-badge&logoColor=white">
-  </a>
   <a href="https://jan-eggenberger.ch">
-    <img src="https://img.shields.io/badge/Website-jan--eggenberger.ch-000000?style=for-the-badge&logoColor=white">
-  </a>
-  <a href="mailto:jan@eggenberger.biz">
-    <img src="https://img.shields.io/badge/Email-jan%40eggenberger.biz-D14836?style=for-the-badge&logo=mail&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/jan-eggenberger-903517179/">
-    <img src="https://img.shields.io/badge/LinkedIn-Jan%20Eggenberger-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=D97757&center=true&vCenter=true&width=640&lines=Building+AI-powered+SaaS+from+Switzerland;Agents%2C+automation+%26+scalable+web+apps;Next.js+%C2%B7+TypeScript+%C2%B7+C%23+%C2%B7+SQL;Shipping+fast%2C+learning+constantly" alt="Building AI-powered SaaS from Switzerland">
   </a>
 </p>
 
----
+<p align="center">
+  <a href="https://jan-eggenberger.ch"><img src="https://img.shields.io/badge/jan--eggenberger.ch-0d1117?style=for-the-badge&logo=safari&logoColor=white" alt="jan-eggenberger.ch"></a>
+  <a href="https://ha-meira.ch"><img src="https://img.shields.io/badge/ha--meira.ch-0d1117?style=for-the-badge&logo=safari&logoColor=white" alt="ha-meira.ch"></a>
+  <a href="https://helvetibill.ch"><img src="https://img.shields.io/badge/helvetibill.ch-0d1117?style=for-the-badge&logo=safari&logoColor=white" alt="helvetibill.ch"></a>
+  <a href="https://www.linkedin.com/in/jan-eggenberger-903517179/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:jan@eggenberger.biz"><img src="https://img.shields.io/badge/Email-D97757?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
+</p>
 
-# 🚀 About Me
+<br>
 
- Based in Switzerland  
-- 👨‍💻 Software developer based in Switzerland
-- 🧠 Focus on SaaS, scalable web applications, and automation
-- ⚙️ Building with Next.js, C#, SQL, and TypeScript
-- 🚀 Always exploring new technologies and improving systems
+## 👋 About
 
----
+I'm **Jan**, a software engineer from Switzerland 🇨🇭 who builds SaaS products and puts AI to work inside them.
 
-# 🧠 Tech Stack
+```ts
+const jan = {
+  role: "AI Engineer & Software Engineer",
+  location: "Switzerland",
+  focus: ["AI-powered SaaS", "agents & automation", "scalable web apps"],
+  stack: ["Next.js", "TypeScript", "C#", "SQL"],
+  building: ["ha-meira.ch", "helvetibill.ch"],
+  alwaysLearning: true,
+};
+```
 
-### 💻 Languages
-<img src="https://img.shields.io/badge/-C%23-239120?style=flat&logo=c-sharp&logoColor=white">  <img src="https://img.shields.io/badge/-Xbase%2B%2B-00599C?style=flat&logoColor=white">  <img src="https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=mysql&logoColor=white">  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black">  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white">
-
-### 🎨 Frontend
-<img src="https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white">  <img src="https://img.shields.io/badge/-Angular-DD0031?style=flat&logo=angular&logoColor=white">  <img src="https://img.shields.io/badge/-React-000000?style=flat&logo=react&logoColor=00c8ff">  <img src="https://img.shields.io/badge/-Tailwind%20CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white">  <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white">  <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white">
-
-### ⚙️ Tools & Platforms
-<img src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white">  <img src="https://img.shields.io/badge/-Github-000000?style=flat&logo=github&logoColor=white">  <img src="https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white">  <img src="https://img.shields.io/badge/-Vercel-000000?style=flat&logo=vercel&logoColor=white">
-
----
-
-# ☕ Support My Work
-
-If you enjoy my projects and want to support my work:
+## 🤖 AI Engineering
 
 <p>
-  <a href="https://ko-fi.com/jxnegg">
-    <img src="https://img.shields.io/badge/Buy%20me%20a%20Coffee-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white">
-  </a>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
+  <img src="https://img.shields.io/badge/Claude%20Code-1f2937?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/Model%20Context%20Protocol-0d1117?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol">
+  <img src="https://img.shields.io/badge/AI%20Agents-1f2937?style=for-the-badge&logo=robotframework&logoColor=white" alt="AI Agents">
+  <img src="https://img.shields.io/badge/Workflow%20Automation-0d1117?style=for-the-badge&logo=githubactions&logoColor=white" alt="Workflow Automation">
 </p>
 
----
+- 🧩 Integrating LLMs into real products – not demos
+- 🛠️ Agentic workflows and tool integrations via MCP
+- ⚡ Automating the boring parts so software ships faster
 
-# 💬 Let's Connect
+## 🧠 Tech Stack
 
-I'm always open to discussing:
+**Languages**
 
-- new projects  
-- creative ideas  
-- interesting collaborations  
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,cs,html,css" alt="TypeScript, JavaScript, C#, HTML, CSS">
+  <br>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/Xbase%2B%2B-00599C?style=flat-square" alt="Xbase++">
+</p>
 
-If you want to build something great together **let's talk 🚀**
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,angular,tailwind" alt="Next.js, React, Angular, Tailwind CSS">
+</p>
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" alt="Git, GitHub, VS Code, Vercel">
+</p>
+
+## 🚀 Projects
+
+| Project | What it is |
+| --- | --- |
+| [**ha-meira.ch**](https://ha-meira.ch) | Web development & digital products |
+| [**helvetibill.ch**](https://helvetibill.ch) | Swiss invoicing SaaS |
+| [**jan-eggenberger.ch**](https://jan-eggenberger.ch) | Personal site & portfolio |
+
+## 📊 GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=fedit-je&show_icons=true&hide_border=true&bg_color=0d1117&title_color=d97757&icon_color=d97757&text_color=c9d1d9" height="165" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fedit-je&layout=compact&hide_border=true&bg_color=0d1117&title_color=d97757&text_color=c9d1d9" height="165" alt="Top languages">
+</p>
+
+## 💬 Let's Connect
+
+Open for new projects, creative ideas and interesting collaborations.
+If you want to build something great together – **let's talk** 🚀
+
+<p>
+  <a href="mailto:jan@eggenberger.biz"><img src="https://img.shields.io/badge/Say%20hi-D97757?style=for-the-badge&logo=maildotru&logoColor=white" alt="Say hi"></a>
+  <a href="https://ko-fi.com/jxnegg"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Buy me a coffee on Ko-fi"></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0d1117,50:1f2937,100:d97757" alt="" width="100%">
+</p>
