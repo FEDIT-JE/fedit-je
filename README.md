@@ -1,7 +1,7 @@
 <!-- Previous version of this README: backup/README-2026-12-23.md -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,50:1f2937,100:d97757&text=Jan%20Eggenberger&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Software%20Engineer%20%40%20Federer%20Informatik%20AG&descAlignY=58&descSize=18" alt="Jan Eggenberger – AI Engineer & Software Engineer at Federer Informatik AG" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,50:1f2937,100:d97757&text=Jan%20Eggenberger&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Software%20Engineer%20from%20Switzerland&descAlignY=58&descSize=18" alt="Jan Eggenberger – AI Engineer & Software Engineer from Switzerland" width="100%">
 </p>
 
 <p align="center">
@@ -13,7 +13,8 @@
 <p align="center">
   <a href="https://jan-eggenberger.ch"><img src="https://img.shields.io/badge/jan--eggenberger.ch-0d1117?style=for-the-badge&logo=safari&logoColor=white" alt="jan-eggenberger.ch"></a>
   <a href="https://ha-meira.ch"><img src="https://img.shields.io/badge/ha--meira.ch-0d1117?style=for-the-badge&logo=safari&logoColor=white" alt="ha-meira.ch"></a>
-  <a href="https://helvetibill.ch"><img src="https://img.shields.io/badge/helvetibill.ch-0d1117?style=for-the-badge&logo=safari&logoColor=white" alt="helvetibill.ch"></a>
+  <img src="https://img.shields.io/badge/OffloadStudios-0d1117?style=for-the-badge" alt="OffloadStudios">
+  <img src="https://img.shields.io/badge/CVolution-0d1117?style=for-the-badge" alt="CVolution">
   <a href="https://www.linkedin.com/in/jan-eggenberger-903517179/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:jan@eggenberger.biz"><img src="https://img.shields.io/badge/Email-D97757?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
 </p>
@@ -36,7 +37,7 @@ const jan = {
   location: "Switzerland",
   focus: ["AI-powered SaaS", "agents & automation", "scalable web apps"],
   stack: ["Next.js", "TypeScript", "C#"],
-  sideProjects: ["ha-meira.ch", "helvetibill.ch"],
+  sideProjects: ["ha-meira.ch", "OffloadStudios", "CVolution"],
   alwaysLearning: true,
 };
 ```
@@ -57,38 +58,24 @@ const jan = {
 
 ## 🧠 Tech Stack
 
-**Languages**
+<div align="center">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,cs,html,css" alt="TypeScript, JavaScript, C#, HTML, CSS">
-</p>
+| Languages | Frontend | Tools & Platforms |
+| :---: | :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=ts,js,cs,html,css&perline=3" alt="TypeScript, JavaScript, C#, HTML, CSS"> | <img src="https://skillicons.dev/icons?i=nextjs,react,angular,tailwind&perline=2" alt="Next.js, React, Angular, Tailwind CSS"> | <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&perline=2" alt="Git, GitHub, VS Code, Vercel"> |
 
-**Frontend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,angular,tailwind" alt="Next.js, React, Angular, Tailwind CSS">
-</p>
-
-**Tools & Platforms**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" alt="Git, GitHub, VS Code, Vercel">
-</p>
+</div>
 
 ## 💼 Experience
+
+<div align="center">
 
 | | Role | Where |
 | --- | --- | --- |
 | 🟢 **Now** | Software Engineer | **Federer Informatik AG** · Switzerland |
-| 🚀 **Side** | Founder & Developer | [ha-meira.ch](https://ha-meira.ch) · [helvetibill.ch](https://helvetibill.ch) |
+| 🚀 **Side** | Founder & Developer | [ha-meira.ch](https://ha-meira.ch) · OffloadStudios · CVolution |
 
-## 🚀 Projects
-
-| Project | What it is |
-| --- | --- |
-| [**ha-meira.ch**](https://ha-meira.ch) | Web development & digital products |
-| [**helvetibill.ch**](https://helvetibill.ch) | Swiss invoicing SaaS |
-| [**jan-eggenberger.ch**](https://jan-eggenberger.ch) | Personal site & portfolio |
+</div>
 
 ## 📊 GitHub
 
