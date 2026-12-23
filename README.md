@@ -15,6 +15,7 @@
   <a href="https://ha-meira.ch"><img src="https://img.shields.io/badge/ha--meira.ch-0d1117?style=for-the-badge&logo=safari&logoColor=white" alt="ha-meira.ch"></a>
   <a href="https://offload-studios.ch"><img src="https://img.shields.io/badge/offload--studios.ch-0d1117?style=for-the-badge&logo=safari&logoColor=white" alt="offload-studios.ch"></a>
   <a href="https://cvolution.ch"><img src="https://img.shields.io/badge/cvolution.ch-0d1117?style=for-the-badge&logo=safari&logoColor=white" alt="cvolution.ch"></a>
+  <br>
   <a href="https://www.linkedin.com/in/jan-eggenberger-903517179/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:jan@eggenberger.biz"><img src="https://img.shields.io/badge/Email-D97757?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
 </p>
