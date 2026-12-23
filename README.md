@@ -13,8 +13,8 @@
 <p align="center">
   <a href="https://jan-eggenberger.ch"><img src="https://img.shields.io/badge/jan--eggenberger.ch-0d1117?style=for-the-badge&logo=safari&logoColor=white" alt="jan-eggenberger.ch"></a>
   <a href="https://ha-meira.ch"><img src="https://img.shields.io/badge/ha--meira.ch-0d1117?style=for-the-badge&logo=safari&logoColor=white" alt="ha-meira.ch"></a>
-  <img src="https://img.shields.io/badge/OffloadStudios-0d1117?style=for-the-badge" alt="OffloadStudios">
-  <img src="https://img.shields.io/badge/CVolution-0d1117?style=for-the-badge" alt="CVolution">
+  <a href="https://offload-studios.ch"><img src="https://img.shields.io/badge/offload--studios.ch-0d1117?style=for-the-badge&logo=safari&logoColor=white" alt="offload-studios.ch"></a>
+  <a href="https://cvolution.ch"><img src="https://img.shields.io/badge/cvolution.ch-0d1117?style=for-the-badge&logo=safari&logoColor=white" alt="cvolution.ch"></a>
   <a href="https://www.linkedin.com/in/jan-eggenberger-903517179/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:jan@eggenberger.biz"><img src="https://img.shields.io/badge/Email-D97757?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
 </p>
@@ -73,7 +73,7 @@ const jan = {
 | | Role | Where |
 | --- | --- | --- |
 | 🟢 **Now** | Software Engineer | **Federer Informatik AG** · Switzerland |
-| 🚀 **Side** | Founder & Developer | [ha-meira.ch](https://ha-meira.ch) · OffloadStudios · CVolution |
+| 🚀 **Side** | Founder & Developer | [ha-meira.ch](https://ha-meira.ch) · [OffloadStudios](https://offload-studios.ch) · [CVolution](https://cvolution.ch) |
 
 </div>
 
