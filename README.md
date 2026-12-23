@@ -81,8 +81,10 @@ const jan = {
 ## 📊 GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fedit-je&show_icons=true&hide_border=true&bg_color=0d1117&title_color=d97757&icon_color=d97757&text_color=c9d1d9" height="165" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fedit-je&layout=compact&hide_border=true&bg_color=0d1117&title_color=d97757&text_color=c9d1d9" height="165" alt="Top languages">
+  <img src="https://streak-stats.demolab.com?user=fedit-je&amp;hide_border=true&amp;background=0d1117&amp;ring=d97757&amp;fire=d97757&amp;currStreakLabel=d97757&amp;sideLabels=c9d1d9&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;dates=8b949e&amp;stroke=30363d" alt="GitHub contribution streak" width="100%">
+</p>
+<p align="center">
+  <img src="https://ghchart.rshah.org/d97757/fedit-je" alt="GitHub contribution calendar" width="100%">
 </p>
 
 ## 💬 Let's Connect
